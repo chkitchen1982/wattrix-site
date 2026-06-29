@@ -8,24 +8,28 @@ export default function Footer() {
         </div>
         <div className="footer__col">
           <h4>Leistungen</h4>
+          <a href="#/leistungen/betriebsfuehrung">Technische Betriebsführung</a>
           <a href="#/leistungen/direktvermarktung">Direktvermarktung</a>
           <a href="#/leistungen/stromhandel-vpp">Stromhandel &amp; VPP</a>
           <a href="#/leistungen/ppa">PPA &amp; Grünstrom</a>
-          <a href="#/anlagentypen">Anlagentypen</a>
-          <a href="#/pakete">Pakete &amp; Preise</a>
+          <a href="#/leistungen/reporting">Reporting &amp; Abrechnung</a>
+          <a href="#/leistungen/verwaltung">Kaufmännische Verwaltung</a>
         </div>
         <div className="footer__col">
-          <h4>Technologie</h4>
+          <h4>Angebot &amp; Technologie</h4>
           <a href="#/ki">Energie AI</a>
-          <a href="#/aktuelles">Aktuelles &amp; Insights</a>
-          <a href="#/faq">FAQ</a>
+          <a href="#/anlagentypen">Anlagentypen</a>
+          <a href="#/pakete">Pakete &amp; Preise</a>
+          <a href="#/referenzen">Referenzen</a>
         </div>
         <div className="footer__col">
           <h4>Unternehmen</h4>
           <a href="#/ueber-uns">Über uns</a>
+          <a href="#/team">Team Members</a>
           <a href="#/nachhaltigkeit">Nachhaltigkeit</a>
-          <a href="#/referenzen">Referenzen</a>
           <a href="#/karriere">Karriere</a>
+          <a href="#/aktuelles">Aktuelles &amp; Insights</a>
+          <a href="#/faq">FAQ</a>
           <a href="#/kontakt">Kontakt</a>
         </div>
       </div>
