@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" fill="none" role="img" aria-label="Virtuelles Kraftwerk: vernetzte Erzeuger">
+  <defs>
+    <linearGradient id="hub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f4e8c"/>
+      <stop offset="1" stop-color="#16335b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#18a0e8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#18a0e8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="460" height="360" rx="20" fill="#f3f7fc"/>
+  <circle cx="230" cy="180" r="150" fill="url(#glow)"/>
+
+  <!-- links -->
+  <g stroke="#18a0e8" stroke-width="2.2" opacity="0.6">
+    <line x1="230" y1="180" x2="90" y2="80"/>
+    <line x1="230" y1="180" x2="370" y2="80"/>
+    <line x1="230" y1="180" x2="70" y2="250"/>
+    <line x1="230" y1="180" x2="390" y2="250"/>
+    <line x1="230" y1="180" x2="230" y2="310"/>
+  </g>
+
+  <!-- satellite nodes -->
+  <g>
+    <g transform="translate(90 80)"><circle r="24" fill="#fff" stroke="#cfe0f0" stroke-width="2"/><text x="0" y="6" font-size="20" text-anchor="middle">☀️</text></g>
+    <g transform="translate(370 80)"><circle r="24" fill="#fff" stroke="#cfe0f0" stroke-width="2"/><text x="0" y="6" font-size="20" text-anchor="middle">🔋</text></g>
+    <g transform="translate(70 250)"><circle r="24" fill="#fff" stroke="#cfe0f0" stroke-width="2"/><text x="0" y="6" font-size="20" text-anchor="middle">💨</text></g>
+    <g transform="translate(390 250)"><circle r="24" fill="#fff" stroke="#cfe0f0" stroke-width="2"/><text x="0" y="6" font-size="20" text-anchor="middle">⚡</text></g>
+    <g transform="translate(230 310)"><circle r="24" fill="#fff" stroke="#cfe0f0" stroke-width="2"/><text x="0" y="6" font-size="20" text-anchor="middle">🏠</text></g>
+  </g>
+
+  <!-- central hub -->
+  <circle cx="230" cy="180" r="44" fill="url(#hub)"/>
+  <circle cx="230" cy="180" r="30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="138 30" transform="rotate(-58 230 180)"/>
+  <circle cx="254" cy="166" r="7" fill="#18a0e8"/>
+</svg>
