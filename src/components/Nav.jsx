@@ -37,10 +37,12 @@ export default function Nav({ route = '/' }) {
 
   useEffect(() => { setOpen(false) }, [route])
 
+  const close = () => setOpen(false)
+
   return (
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="nav__inner container">
-        <a className="brand" href="#/" aria-label="Wattrix Operations AG — Startseite">
+        <a className="brand" href="#/" aria-label="Wattrix Operations AG — Startseite" onClick={close}>
           <img className="brand__logo" src="logo-color.svg" alt="Wattrix Operations AG" width="178" height="48" />
         </a>
 
@@ -48,25 +50,25 @@ export default function Nav({ route = '/' }) {
           {nav.map(item =>
             item.children ? (
               <div className="nav__group" key={item.label}>
-                <a href={item.href} className={`nav__top ${isActive(route, item.match) ? 'is-active' : ''}`}>
+                <a href={item.href} className={`nav__top ${isActive(route, item.match) ? 'is-active' : ''}`} onClick={close}>
                   {item.label}<span className="nav__caret" aria-hidden="true">▾</span>
                 </a>
                 <div className="nav__dropdown">
                   {item.children.map(c => (
-                    <a key={c.href + c.label} href={c.href} className={c.sub ? 'is-sub' : ''}>{c.label}</a>
+                    <a key={c.href + c.label} href={c.href} className={c.sub ? 'is-sub' : ''} onClick={close}>{c.label}</a>
                   ))}
                 </div>
               </div>
             ) : item.highlight ? (
-              <a key={item.href} href={item.href} className={`nav__ai ${isActive(route, item.match) ? 'is-active' : ''}`}>
+              <a key={item.href} href={item.href} className={`nav__ai ${isActive(route, item.match) ? 'is-active' : ''}`} onClick={close}>
                 <span className="nav__ai-spark" aria-hidden="true">✦</span>
                 {item.label}
               </a>
             ) : (
-              <a key={item.href} href={item.href} className={isActive(route, item.match) ? 'is-active' : ''}>{item.label}</a>
+              <a key={item.href} href={item.href} className={isActive(route, item.match) ? 'is-active' : ''} onClick={close}>{item.label}</a>
             )
           )}
-          <a className="btn btn--sm" href="#/kontakt">Beratung anfragen</a>
+          <a className="btn btn--sm" href="#/kontakt" onClick={close}>Beratung anfragen</a>
         </nav>
 
         <button className="nav__burger" aria-label="Menü" onClick={() => setOpen(o => !o)}>
