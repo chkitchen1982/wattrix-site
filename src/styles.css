@@ -284,6 +284,8 @@ a { color: inherit; text-decoration: none; }
 .plan--featured .plan__amount { color: var(--blue); }
 /* Pro — deeper blue-grey background to set it apart */
 .plan--pro { background: linear-gradient(170deg, #cfe0f2 0%, #e3edf8 70%); border-color: #b9cfe6; }
+.plan--pro .btn { background: var(--navy); color: #fff; border-color: var(--navy); }
+.plan--pro .btn:hover { background: #0f2545; box-shadow: 0 12px 26px -10px rgba(22, 51, 91, .6); }
 /* AI Enhanced — deep navy + gold, most prominent tier */
 .plan--ai {
   border: 1px solid rgba(230,180,80,.55); color: #fff;
@@ -291,7 +293,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 24px 60px -20px rgba(22,51,91,.6);
 }
 .plan--ai .plan__name { color: #fff; }
-.plan--ai .plan__amount { color: #fff; }
+.plan--ai .plan__amount { color: #fff; font-size: 1.9rem; }
 .plan--ai .plan__tagline,
 .plan--ai .plan__unit,
 .plan--ai .plan__note { color: #cdddee; }
@@ -308,7 +310,7 @@ a { color: inherit; text-decoration: none; }
 .plan__badge--ai { background: linear-gradient(100deg, var(--gold), #f4d488); color: #14315a; box-shadow: 0 6px 18px -6px rgba(230,180,80,.85); }
 .plan__name { font-size: 1.7rem; margin-bottom: .2rem; }
 .plan__tagline { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.2rem; min-height: 2.6em; display: flex; align-items: center; justify-content: center; }
-.plan__price { display: flex; align-items: baseline; justify-content: center; gap: .4rem .5rem; flex-wrap: wrap; min-height: 2.4rem; }
+.plan__price { display: flex; align-items: baseline; align-content: center; justify-content: center; gap: .3rem .5rem; flex-wrap: wrap; min-height: 3.4rem; }
 .plan__amount { font-size: 2.3rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; white-space: nowrap; color: var(--blue); }
 .plan__unit { color: var(--muted); font-size: .92rem; font-weight: 600; }
 .plan__note { color: var(--muted); font-size: .88rem; margin: .5rem 0 1.3rem; min-height: 2.4em; display: flex; align-items: center; justify-content: center; }
@@ -347,9 +349,12 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 540px) {
   .marquee .quote { width: 280px; }
 }
-.quote__metric { display: flex; align-items: baseline; gap: .5rem; }
-.quote__metric-val { font-size: 1.9rem; font-weight: 800; color: var(--blue); letter-spacing: -.03em; }
-.quote__metric-label { font-size: .82rem; color: var(--muted); }
+.quote__tag {
+  align-self: flex-start;
+  font-size: .72rem; font-weight: 600; letter-spacing: .02em;
+  color: var(--blue); background: rgba(31, 78, 140, .08);
+  padding: .28rem .6rem; border-radius: 999px;
+}
 .quote blockquote { margin: 0; color: var(--ink); font-size: 1rem; line-height: 1.6; flex: 1; }
 .quote figcaption { display: flex; align-items: center; gap: .8rem; }
 .quote__avatar {

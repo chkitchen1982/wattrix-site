@@ -11,7 +11,7 @@ export default function Referenzen() {
         path="/referenzen"
         eyebrow="Referenzen"
         title="Was Anlagenbetreiber über uns sagen"
-        lead="Über 180 MWp installierte Leistung in der EU vertrauen auf die Betriebsführung und Vermarktung durch Wattrix."
+        lead="Anlagenbetreiber in der EU setzen für die Betriebsführung und Vermarktung ihrer Anlagen auf Wattrix."
       />
       <Stats />
       <Reveal><Testimonials withHead={false} /></Reveal>

@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 
 const stats = [
-  { value: 180, suffix: ' MWp', label: 'in technischer Betriebsführung' },
-  { value: 320, suffix: ' GWh', label: 'p. a. an Spot & Intraday vermarktet' },
-  { value: 99.4, suffix: ' %', label: 'technische Verfügbarkeit (PR-basiert)', decimals: 1 },
-  { value: 24, suffix: ' / 7', label: 'Monitoring, Handel & Bilanzkreis' },
+  { value: 150, suffix: ' MWp', label: 'in technischer Betriebsführung' },
+  { value: 6, suffix: '', label: 'EU-Märkte: Spot, Intraday & Regelenergie' },
+  { value: 98, suffix: ' %', label: 'technische Verfügbarkeit im Portfolio' },
+  { value: 24, suffix: ' / 7', label: 'Monitoring & Bilanzkreismanagement' },
 ]
 
 function useCountUp(target, decimals = 0, run) {

@@ -1,62 +1,52 @@
 const quotes = [
   {
-    text: 'Seit der Übernahme durch Wattrix läuft unser Park spürbar stabiler — und die Direktvermarktung bringt messbar mehr Erlös. Endlich ein Partner, der Technik und Markt versteht.',
-    name: 'M. Brandt',
-    role: 'Geschäftsführer, Helios Energie GmbH',
-    metric: '+6,8 %',
-    metricLabel: 'Mehrerlös p. a.',
+    text: 'Seit der Übernahme durch Wattrix läuft unser Park stabiler, und die Direktvermarktung bringt bessere Erlöse. Ein Partner, der Technik und Markt zusammen denkt.',
+    name: 'M. B.',
+    role: 'Geschäftsführung, Solarpark Süddeutschland',
+    tag: 'Direktvermarktung',
   },
   {
-    text: 'Das monatliche Reporting ist transparent und nachvollziehbar. Wir wissen jederzeit, wie unsere Anlage performt — ohne uns selbst kümmern zu müssen.',
-    name: 'A. Keller',
-    role: 'Asset Manager, SonnenInvest AG',
-    metric: '99,5 %',
-    metricLabel: 'Verfügbarkeit',
+    text: 'Das monatliche Reporting ist transparent und nachvollziehbar. Wir wissen jederzeit, wie unsere Anlage läuft — ohne uns selbst darum kümmern zu müssen.',
+    name: 'A. K.',
+    role: 'Asset Management, PV-Portfolio',
+    tag: 'Reporting',
   },
   {
-    text: 'Die Bündelung im virtuellen Kraftwerk hat uns Zugang zu Märkten verschafft, die für uns allein nie erreichbar gewesen wären. Professionell von A bis Z.',
-    name: 'T. Vogt',
-    role: 'Betreiber, NordWind Park KG',
-    metric: '320 GWh',
-    metricLabel: 'im VPP gehandelt',
+    text: 'Die Bündelung im virtuellen Kraftwerk verschafft uns Zugang zu Märkten, die für uns allein kaum erreichbar wären. Durchweg professionell.',
+    name: 'T. V.',
+    role: 'Betreiber, Onshore-Windpark',
+    tag: 'Virtuelles Kraftwerk',
   },
   {
-    text: 'Mit der Batterievermarktung über Wattrix erschließen wir Regelenergie- und Flexibilitätserlöse, die wir vorher schlicht liegen gelassen haben.',
-    name: 'S. Hofmann',
-    role: 'Projektleiterin, TerraSol Portfolio',
-    metric: '+12 %',
-    metricLabel: 'Erlös aus Flexibilität',
+    text: 'Mit der Batterievermarktung über Wattrix erschließen wir Flexibilitäts- und Regelenergieerlöse, die zuvor ungenutzt blieben.',
+    name: 'S. H.',
+    role: 'Projektleitung, Freiflächenanlage',
+    tag: 'Batterievermarktung',
   },
   {
-    text: 'Über das von Wattrix strukturierte PPA haben wir uns langfristige, planbare Erlöse gesichert — ein entscheidender Schritt nach Ende der EEG-Förderung.',
-    name: 'R. Lehmann',
-    role: 'CFO, GreenGrid Energy',
-    metric: '15 Jahre',
-    metricLabel: 'PPA-Laufzeit',
+    text: 'Über ein von Wattrix strukturiertes PPA haben wir uns langfristig planbare Erlöse gesichert — ein wichtiger Schritt nach Ende der Förderung.',
+    name: 'R. L.',
+    role: 'Kaufmännische Leitung, Energieportfolio',
+    tag: 'PPA',
   },
   {
-    text: 'Das Onboarding war reibungslos, der Ansprechpartner immer erreichbar. Bei einer Störung waren wir innerhalb von Stunden wieder am Netz.',
-    name: 'C. Bauer',
-    role: 'Betriebsleiter, Helios Energie GmbH',
-    metric: '< 24 h',
-    metricLabel: 'Reaktionszeit',
+    text: 'Das Onboarding verlief reibungslos, der Ansprechpartner war stets erreichbar. Bei einer Störung waren wir zügig wieder am Netz.',
+    name: 'C. B.',
+    role: 'Betriebsleitung, Solarpark',
+    tag: 'Service',
   },
   {
-    text: 'Durch präzise Prognosen und konsequentes Bilanzkreismanagement sind unsere Ausgleichsenergiekosten deutlich gesunken. Das rechnet sich.',
-    name: 'J. Frei',
-    role: 'Asset Manager, SonnenInvest AG',
-    metric: '−18 %',
-    metricLabel: 'Ausgleichsenergiekosten',
+    text: 'Durch präzise Prognosen und konsequentes Bilanzkreismanagement sind unsere Ausgleichsenergiekosten gesunken.',
+    name: 'J. F.',
+    role: 'Asset Management, PV-Portfolio',
+    tag: 'Bilanzkreismanagement',
   },
 ]
 
 function Quote({ q }) {
   return (
     <figure className="quote">
-      <div className="quote__metric">
-        <span className="quote__metric-val">{q.metric}</span>
-        <span className="quote__metric-label">{q.metricLabel}</span>
-      </div>
+      {q.tag && <span className="quote__tag">{q.tag}</span>}
       <blockquote>“{q.text}”</blockquote>
       <figcaption>
         <span className="quote__avatar" aria-hidden="true">{q.name.split(' ').pop()[0]}</span>
@@ -78,8 +68,8 @@ export default function Testimonials({ withHead = true }) {
             <p className="eyebrow">Referenzen</p>
             <h2>Was Anlagenbetreiber über uns sagen</h2>
             <p className="section__sub">
-              Über 180 MWp installierte Leistung in der EU vertrauen auf die
-              Betriebsführung und Vermarktung durch Wattrix.
+              Anlagenbetreiber in der EU setzen für die Betriebsführung und
+              Vermarktung ihrer Anlagen auf Wattrix.
             </p>
           </div>
         </div>
